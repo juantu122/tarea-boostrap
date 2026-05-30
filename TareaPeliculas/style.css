@@ -1,0 +1,14 @@
+/* Asegura que todas las imágenes de las tarjetas tengan la misma altura */
+.card-img-top {
+    height: 450px; 
+    object-fit: cover; 
+    object-position: center; 
+}
+
+.card {
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.02);
+}
